@@ -34,4 +34,22 @@ func main() {
 	slice = append(slice, 20) //append permite adicionar + um elemento no slice
 	fmt.Println(slice)
 
+	slice2 := array2[1:3]
+	fmt.Println(slice2)
+
+	array2[1] = "Posição alterada"
+	fmt.Println(slice2)
+
+	// Arrays Interno
+	fmt.Println("------------")
+	slice3 := make([]float32, 10, 11)
+	fmt.Println(slice3)
+	fmt.Println(len(slice3)) //lenght
+	fmt.Println(cap(slice3)) //capacidade
+
+	slice3 = append(slice3, 5)
+	slice3 = append(slice3, 6)
+	fmt.Println(slice3)
+	fmt.Println(len(slice3)) //lenght
+	fmt.Println(cap(slice3)) //capacidade
 }
